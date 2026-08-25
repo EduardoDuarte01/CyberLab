@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberLab</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <h1>🛡️ CyberLab</h1>
+            <nav>
+                <a href="#">🏠 Dashboard </a>
+                <a href="#">🔐 Senhas</a>
+                <a href="#">🎣 Phishing</a>
+                <a href="#">🌐 Analisador de URLs</a>
+                <a href="#">📊 Estatísticas</a>
+                <a href="#">🧠Quiz</a>
+            </nav>
+        </aside>
+       
+        <main class="content">
+            <h2> Dashboard </h2>
+            <p>Bem-vindo ao CyberLab!</p>
+            <div class="cards">
+                
+                <div class="card">
+                    <h3>🔐 Senhas</h3>
+                    <p>Analise a força de uma senha.</p>
+                </div>
+
+                <div class="card">
+                    <h3>🎣 Phishing</h3>
+                    <p>Aprenda a identificar ataques de phishing.</p>
+                </div>
+
+                <div class="card">
+                    <h3>🌐 Analisador de URLs</h3>
+                    <p>Verifique a segurança de uma URL.</p>
+                </div>
+
+                <div class="card">
+                    <h3>🧠 Quiz</h3>
+                    <p>Teste seus conhecimentos sobre cibersegurança.</p>
+
+                </div>
+
+            </div>
+
+            <section class="password-section">
+                <h2>🔐 Analisador de Senhas</h2>
+                <p> Digite uma senha para verificar sua força.</p>
+                <input
+                    type="password" 
+                    id="passwordInput" 
+                    placeholder="Digite sua senha">  
+                <button id="analyzeButton">Analisar senha</button>
+                <div id="passwordResult"></div>
+
+            </section>
+        </main>
+        
+    </div> 
+    <script src="js/app.js"></script> 
+</body>
+</html>

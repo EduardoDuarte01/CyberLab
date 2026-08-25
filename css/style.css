@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    background-color: #0f172a;
+    color: white;
+    font-family: Arial, sans-serif;
+}   
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+.sidebar {
+    width: 240px;
+    background-color: #020617;
+    padding: 20px;
+}
+.content {
+    flex: 1;
+    padding: 40px;
+}
+
+nav a {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-bottom: 10px;
+    padding: 12px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+}
+nav a:hover {
+    background-color: #1e293b;
+    color: #ffffff;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+   
+}
+
+.card {
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    
+}
+
+.password-section input,
+.password-section button {
+    display: block;
+  
+}
+
+.password-section input {
+    width: 300px;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: none;
+}
+
+.password-section button {
+    padding: 12px 20px;
+    background-color: #38bdf8;
+    color: #020617;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
